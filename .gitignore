@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+.sites-runtime/
+.wrangler/
+*.log
+.env*
+public/config/database.php
+out/config/database.php
+private-uploads/
+!.env.example
+.vscode/
+.idea/
+.DS_Store
