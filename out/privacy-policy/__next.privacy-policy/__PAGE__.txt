@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/0_5b9-bt1_sk0.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"container-x pt-36 pb-24","children":[["$","span",null,{"className":"eyebrow","children":"Legal"}],["$","h1",null,{"className":"mt-6 text-5xl font-medium","children":"Privacy Policy"}],["$","div",null,{"className":"mt-8 max-w-3xl space-y-5 text-sm leading-7 text-[var(--color-text-muted)]","children":[["$","p",null,{"children":"Botbruz collects only the information submitted through enquiry and application forms to respond to requests and operate its services."}],["$","p",null,{"children":"Form information may include your name, email, phone number, organisation and message. It is not sold to advertisers."}],["$","p",null,{"children":"For privacy questions, contact botbruzrobotics@gmail.com."}]]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"8T2yXu8KDsdczyn_xEa9H"}
+4:null
